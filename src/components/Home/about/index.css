@@ -1,0 +1,31 @@
+.home_about_highlight::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 35px;
+  background: linear-gradient(to bottom, var(--primary-color));
+  vertical-align: middle;
+  margin-right: 10px;
+  margin-top: -10px !important;
+}
+
+.home_about_heading{
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.home_about_para{
+    font-size: 15px;
+    text-align: justify;
+}
+
+.home_about_button{
+    border: 0;
+    background-color: var(--primary-color);
+    padding: 5px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 0.5px;
+    border-radius: 5px;
+}

@@ -1,0 +1,39 @@
+.contact-address-card{
+    border: 1px solid var(--primary-color);
+    padding: 30px 10px 20px 20px;
+}
+
+.contact-address-heading{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.contact-address-content{
+    color: rgb(213, 213, 213);
+    font-size: 14px;
+}
+
+.contact-address-number{
+    font-size: 15px;
+    font-weight: 500;
+    /* margin-bottom: 21px; */
+}
+
+.contact-mail-icon{
+    font-size: 25px;
+    background-color: var(--primary-color);
+    padding: 10px;
+    border-radius: 100px;
+}
+
+.contact-img{
+    max-height: 500px;
+}
+
+.contact-main-btm{
+    margin-bottom: 15%;
+}
+
+.footer-pink-name1{
+    color: var(--primary-color);
+}

@@ -1,0 +1,74 @@
+.event-home-btn {
+    border: 0;
+    padding: 5px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+/*  */
+
+.event-list-card {
+    box-shadow: 0px 0px 70px rgba(0, 0, 0, .25);
+    border: none;
+    -webkit-transition: .3s ease-in-out;
+    -moz-transition: .3s ease-in-out;
+    -o-transition: .3s ease-in-out;
+    transition: .3s ease-in-out;
+}
+
+.event-list-card:hover {
+    box-shadow: 0px 0px 80px rgba(0, 0, 0, .35);
+}
+
+.event-list-card-btn {
+    background: var(--primary-color);
+    top: 45px;
+    position: relative;
+    margin-top: -45px;
+    -webkit-transition: .3s ease-in-out;
+    -moz-transition: .3s ease-in-out;
+    -o-transition: .3s ease-in-out;
+    transition: .3s ease-in-out;
+    border: 1px solid var(--primary-color);
+    color: white;
+    padding: 5px 20px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.event-list-card-btn:hover {
+    top: 47px;
+    background-color: var(--primary-color);
+    border: 0;
+    color: white;
+}
+
+.event-list-card-title {
+    font-size: 19px;
+    font-weight: 600 !important;
+}
+
+.event-list-card-text {
+    font-size: 15px;
+    color: rgb(77, 76, 76);
+}
+
+.event-list-card-img-top {
+    border-radius: 5px 5px 0px 0px;
+}
+
+.event-list-title-code::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 25px;
+    background: linear-gradient(180deg, var(--primary-color));
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.pst-get-desc{
+    text-align: justify !important;
+}

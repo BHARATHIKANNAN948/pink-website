@@ -1,0 +1,13 @@
+.back-to-top-btn{
+    background-color: var(--primary-color) !important;
+    color: white !important;
+    font-weight: 900 !important;
+    font-size: 18px !important;
+    bottom: 20px;
+    right: 30px;
+    z-index: 999;
+}
+
+.main-content{
+    height: 100% !important;
+}

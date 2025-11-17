@@ -1,0 +1,22 @@
+.card-ads-icon{
+    display: inline;
+    padding: 10px 13px;
+    background-color:  var(--primary-color);
+    border-radius: 100%;
+    color: white;
+    font-size: 20px;
+}
+
+.card-ads-header{
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.card-ads-content{
+    font-size: 15px;
+    text-align: justify;
+}
+
+.ads-card{
+    min-height: 207px;
+}

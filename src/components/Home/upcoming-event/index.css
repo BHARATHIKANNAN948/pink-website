@@ -1,0 +1,105 @@
+
+:root {
+  --white: #efe;
+  --blackish: #23252f;
+  --black-light: #3d3b36;
+  --black-dark: #1c1c1c;
+  --beige-sand-light: #f9eedc;
+  --beige-sand-dark: #d6bb9a;
+  --transparent: rgba(255, 255, 255, 0);
+  --transition-duration: 0.5s;
+  --font-size-p: clamp(1rem, 1.2vw, 1.3rem);
+  --font-size-h2: clamp(1.5rem, (2vw + 1rem), 2rem);
+}
+
+.upcoming-event-card {
+  /* width: clamp(230px, 35%, 920px); */
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
+  border-radius: 5px;
+  transition: var(--transition-duration);
+}
+
+.upcoming-event-card:hover {
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.6);
+  transition: var(--transition-duration);
+}
+.upcoming-event-img {
+  position: relative;
+  /* border: blue solid; */
+  border-radius: 5px;
+}
+
+.upcoming-event-img::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  transition: var(--transition-duration);
+  background: rgba(0, 0, 0, 0);
+}
+
+.upcoming-event-card:hover .upcoming-event-img::before {
+  background: rgba(0, 0, 0, 0.5);
+  transition: var(--transition-duration);
+  border-radius: 5px;
+}
+.upcoming-main-card-img {
+  display: block;
+  max-inline-size: 100%;
+  border-radius: 5px;
+}
+
+.upcoming-event-text-box {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  bottom: -100%;
+  left: 0;
+  padding: 0.4rem 0.8rem;
+  transition: var(--transition-duration);
+  border-radius: 5px 5px 0 0;
+}
+
+.upcoming-event-card:hover .upcoming-event-text-box {
+  transition: var(--transition-duration);
+  animation: move-to-top 0.7s forwards;
+}
+
+@keyframes move-to-top {
+  0% {
+    bottom: -80%;
+  }
+  40% {
+    bottom: 5%;
+  }
+  70% {
+    bottom: -20%;
+  }
+  100% {
+    bottom: 0;
+  }
+}
+
+
+.upcoming-event-title{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.upcoming-event-description{
+    font-size: 17px;
+    color: #b8b8b8;
+}
+
+.upcoming-event-list-btn{
+    border: 0;
+    background-color:var(--primary-color);
+    padding: 5px 20px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 500;
+}

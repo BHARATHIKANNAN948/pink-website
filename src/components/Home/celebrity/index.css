@@ -1,0 +1,76 @@
+
+.home_we_do_tabs {
+  display: flex;
+  position: relative;
+  border-bottom: 1px solid var(--primary-color);
+  width: fit-content;
+  margin: auto;
+}
+
+.home_we_do_tab {
+  padding: 10px 20px;
+  cursor: pointer;
+  color: white;
+  transition: color 0.3s ease;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.home_we_do_tab:hover {
+  color: white;
+}
+
+.home_we_do_indicator {
+  position: absolute;
+  bottom: -1px;
+  height: 3px;
+  background-color: var(--primary-color);
+  transition: all 0.3s ease;
+}
+.home_we_do_tab_content {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.home_celebrity_content_container{
+    background-color: #e7e7e7;
+    color: black;
+}
+
+.home_celebrity_content_para{
+    font-size: 15px;
+    text-align: justify;
+}
+
+.home_celebrity_highlight::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 25px;
+  background: linear-gradient(to bottom, var(--primary-color));
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.home_celebrity_header{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.home_celebrity_button{
+    border: 0;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 5px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .home_we_do_tab {
+    font-size: 0.8rem;
+    padding: 0.5rem 0.8rem;
+  }
+}

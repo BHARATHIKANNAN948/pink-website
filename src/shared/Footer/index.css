@@ -1,0 +1,74 @@
+.footer-container {
+    overflow: hidden;
+}
+
+.footer-top {
+    background-color: #161616;
+    padding: 10px;
+    border-top: 1px solid #6e6d6d;
+}
+
+.footer-hermon-link {
+    font-size: 14px;
+    text-decoration: none;
+    background: linear-gradient(to right, #00adee, #8bc53f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.footer-hermon-link1 {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-hermon-link-category {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-hermon-link-category:hover {
+    color:  var(--primary-color);
+}
+
+.footer-li {
+    list-style: none;
+   margin-left: -20px!important;
+}
+
+.footer-pink-name {
+    color: var(--primary-color);
+}
+
+.footer-content-first{
+    text-align: justify;
+}
+
+.footer-bottom {
+    background-color: white;
+    color: black;
+}
+
+.footer-social-media{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+      margin-left: -20px!important;
+}
+
+.footer-social-link{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.footer-social-link:hover{
+    color: var(--primary-color) !important;
+}
+
+.home_celebrity_highlight-footer::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 25px;
+    background: linear-gradient(180deg, var(--primary-color));
+  vertical-align: middle;
+  margin-right: 10px;
+}

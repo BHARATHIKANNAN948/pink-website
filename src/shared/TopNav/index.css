@@ -1,0 +1,223 @@
+.navbar-main-container {
+    background-color: #000;
+    border-bottom: 1px solid rgb(110, 109, 109);
+    --bs-navbar-padding-y: 0rem !important;
+}
+
+.navbar-img {
+    /* border-left: 1px solid rgb(110, 109, 109); */
+    margin-left: -2.5px !important;
+    padding: 5px 10px;
+}
+
+.navbar-logo {
+    height: 80px !important;
+}
+
+.navbar-collapse {
+    flex-grow: 0.5 !important;
+}
+
+.nav-item-alter {
+    color: white !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+}
+
+.nav-item-alter-1 {
+    text-decoration: none !important;
+}
+
+.navbar-first-container {
+    background-color: black;
+    color: white;
+}
+
+.social-icon {
+    margin-right: 10px;
+    color: white;
+}
+
+.facebook-icon {
+    margin-left: 10px;
+}
+
+.nav-item-alter:hover {
+    color: var( --primary-color) !important;
+}
+
+
+/* Blue background for active nav item */
+
+.nav-item-alter-1.active::before {
+    width: 100%;
+    background-color: transparent !important;
+    /* Bootstrap blue */
+}
+
+
+/* Make text white on active as well */
+
+.nav-item-alter-1.active .nav-item-alter {
+    color: var( --primary-color) !important;
+}
+
+
+/* .navbar-toggler {
+  border-color: white;
+} */
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.gallery-drop span {
+    padding-left: 5px;
+}
+
+.gallery-drop.active-nav {
+    color: var( --primary-color);
+    font-weight: bold;
+}
+
+.nav-item-alter {
+    color: var( --primary-color);
+    text-decoration: none;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient( to right, var( --primary-color), var( --primary-color) 50%, white 50%);
+    background-size: 200% 100%;
+    background-position: 100%;
+}
+
+
+/* When the route is active */
+
+.active-nav .nav-item-alter {
+    background-position: 0%;
+    transition: all 0.8s cubic-bezier(0.000, 0.000, 0.230, 1);
+}
+
+.nav-item-alter:hover {
+    transition: all 0.8s cubic-bezier(0.000, 0.000, 0.230, 1);
+    background-position: 0%;
+}
+
+.navbar-links li a {
+    color: #444;
+    display: block;
+    font-weight: 700;
+   /* line-height: 34px;*/
+    text-decoration: none;
+    transition: all .4s;
+}
+.navbar-links li > a {
+     line-height: 54px;
+}
+
+.navbar-links li.navbar-dropdown {
+    position: relative;
+}
+
+.navbar-links li.navbar-dropdown:hover .dropdown {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.navbar-links li.navbar-dropdown .dropdown {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 190px;
+      background-color: #000000;
+    border-radius: 3px;
+    z-index: 111;
+    text-align: start;
+    padding: 15px;
+    transition: 0.4s all;
+    box-shadow: 0 0px 14px -3px #ffffff9c;
+    border: 1px solid #6e6d6d;
+    margin-top: 0px;
+    transition: all .4s;
+    width: 190px;
+}
+
+.navbar-links li.navbar-dropdown .dropdown a {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-weight: 400;
+       color: #fff;
+}
+
+.navbar-dropdown .dropdown a:hover {
+    padding-left: 10px;
+}
+
+.navbar-links li a:hover {
+    color: var( --primary-color) !important;
+}
+
+
+.navbar-links .active-nav {
+  color: var(--primary-color) !important; 
+}
+
+
+.navbar-toggle {
+  border: none;
+  background: transparent !important;
+  padding: 0;
+}
+
+.navbar-toggle .icon-bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 4px auto;
+  background-color: white; 
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar-toggle.x .icon-bar:nth-of-type(1) {
+  transform: rotate(45deg);
+  transform-origin: 10% 10%;
+}
+
+.navbar-toggle.x .icon-bar:nth-of-type(2) {
+  opacity: 0;
+}
+
+.navbar-toggle.x .icon-bar:nth-of-type(3) {
+  transform: rotate(-45deg);
+  transform-origin: 10% 90%;
+}
+
+.navbar-toggle.x.collapsed .icon-bar:nth-of-type(1),
+.navbar-toggle.x.collapsed .icon-bar:nth-of-type(3) {
+  transform: rotate(0);
+}
+
+.navbar-toggle.x.collapsed .icon-bar:nth-of-type(2) {
+  opacity: 1;
+}
+
+.navbar-toggle {
+  display: none;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-toggle {
+      display: block;
+  }
+
+  .collapse {
+      display: none !important;
+  }
+
+  .collapse.show {
+      display: block !important;
+  }
+}
